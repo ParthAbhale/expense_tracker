@@ -1,0 +1,39 @@
+.analytics-header {
+  border-bottom: 1px solid var(--glass-border);
+}
+.analytics-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(400px, 1fr));
+  gap: 1.5rem;
+  margin-top: 1rem;
+}
+.analytics-card {
+  padding: 1.5rem;
+  height: 400px;
+}
+.full-width {
+  grid-column: 1 / -1;
+}
+.chart-title {
+  margin-bottom: 1rem;
+  text-align: center;
+}
+.empty-chart-state {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  height: 80%;
+}
+.analytics-tooltip {
+  background: rgba(15, 23, 42, 0.9);
+  padding: 1rem;
+  border: 1px solid var(--glass-border);
+  border-radius: 8px;
+}
+.tooltip-title {
+  margin: 0 0 0.5rem 0;
+  font-weight: 600;
+}
+.tooltip-entry {
+  margin: 0;
+}

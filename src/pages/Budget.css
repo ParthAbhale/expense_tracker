@@ -1,0 +1,49 @@
+.budget-header {
+  border-bottom: 1px solid var(--glass-border);
+}
+.budget-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+  gap: 1.5rem;
+  margin-top: 1rem;
+}
+.budget-card {
+  padding: 2rem;
+}
+.budget-subtitle {
+  margin-bottom: 1.5rem;
+  font-size: 0.9rem;
+}
+.budget-input {
+  flex: 1;
+}
+.budget-overview-container {
+  margin-bottom: 1rem;
+}
+.fw-600 {
+  font-weight: 600;
+}
+.budget-progress-bg {
+  width: 100%;
+  height: 12px;
+  background: rgba(255,255,255,0.1);
+  border-radius: 6px;
+  overflow: hidden;
+}
+.budget-progress-bar {
+  height: 100%;
+  border-radius: 6px;
+}
+.progress-primary {
+  background: var(--primary-color);
+}
+.progress-warning {
+  background: var(--warning-color);
+}
+.progress-danger {
+  background: var(--danger-color);
+}
+.budget-footer {
+  margin-top: 0.5rem;
+  font-size: 0.8rem;
+}

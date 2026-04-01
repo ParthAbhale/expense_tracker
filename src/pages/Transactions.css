@@ -1,0 +1,84 @@
+.transactions-header {
+  border-bottom: 1px solid var(--glass-border);
+  flex-wrap: wrap;
+  gap: 1rem;
+}
+.search-bar-container {
+  background: rgba(15, 23, 42, 0.6);
+  padding: 0.5rem 1rem;
+  border-radius: var(--input-radius);
+  border: 1px solid var(--glass-border);
+}
+.search-input {
+  background: none;
+  border: none;
+  color: var(--text-primary);
+  outline: none;
+}
+.filters-row {
+  gap: 1rem;
+  flex-wrap: wrap;
+  margin-top: 0.5rem;
+}
+.filter-select {
+  flex: 1;
+  min-width: 120px;
+}
+.sort-select {
+  flex: 1;
+  min-width: 150px;
+}
+.transactions-list-container {
+  margin-top: 1rem;
+}
+.empty-state {
+  padding: 3rem;
+  text-align: center;
+  color: var(--text-secondary);
+}
+.transactions-stack {
+  gap: 1rem;
+}
+.transaction-card {
+  padding: 1.25rem;
+}
+.transaction-title {
+  margin: 0;
+}
+.category-badge {
+  background: rgba(255, 255, 255, 0.1);
+  padding: 0.2rem 0.6rem;
+  border-radius: 12px;
+}
+.recurring-text {
+  color: var(--primary-color);
+}
+.transaction-notes {
+  margin: 0.5rem 0 0 0;
+  font-size: 0.85rem;
+  color: var(--text-secondary);
+}
+.transaction-amount-income {
+  margin: 0;
+  color: var(--success-color);
+}
+.transaction-amount-expense {
+  margin: 0;
+  color: var(--danger-color);
+}
+.action-buttons {
+  margin-top: 0.5rem;
+}
+.btn-icon {
+  padding: 0.4rem;
+  border-radius: 50%;
+  border: none;
+  display: flex !important;
+}
+.btn-edit {
+  background: rgba(59, 130, 246, 0.1) !important;
+  color: var(--primary-color) !important;
+}
+.btn-delete {
+  background: rgba(239, 68, 68, 0.1) !important;
+}
